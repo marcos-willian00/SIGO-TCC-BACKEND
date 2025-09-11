@@ -35,22 +35,27 @@ O SIGO-TCC (Sistema Integrado de Gestão e Orientação de TCC) visa facilitar a
 
   ```
   MYSQL_ROOT_PASSWORD=root
-  MYSQL_DATABASE=sigo_tcc
-  MYSQL_USER=sigo_user
-  MYSQL_PASSWORD=senha123
+  MYSQL_DATABASE=printdb
+  MYSQL_USER=admin
+  MYSQL_PASSWORD=admin
 
   DB_PORT=3307
   APP_PORT=8000
 
-  SECRET_KEY=sua_chave_secreta
+  # DATABASE_URL for LOCAL execution (when FastAPI runs on host, DB in Docker)
+  # Pydantic's Settings will load this from the .env file.
+
+  DATABASE_URL=mysql+asyncmy://admin:admin@localhost:3307/printdb
+
+  SECRET_KEY=admin
   ALGORITHM=HS256
   ACCESS_TOKEN_EXPIRE_MINUTES=30
 
-  INITIAL_ADMIN_NOME=Administrador
-  INITIAL_ADMIN_EMAIL=admin@sigo.com
-  INITIAL_ADMIN_SENHA=admin123
+  INITIAL_ADMIN_NOME=adm
+  INITIAL_ADMIN_EMAIL=admin@email.com
+  INITIAL_ADMIN_SENHA=12345678
   INITIAL_ADMIN_SIAPE=000000
-  INITIAL_ADMIN_DEPARTAMENTO=Departamento de TCC
+  INITIAL_ADMIN_DEPARTAMENTO=Sistemas
   INITIAL_ADMIN_TITULACAO=Doutor
 
   ```
