@@ -12,7 +12,7 @@ O SIGO-TCC (Sistema Integrado de Gestão e Orientação de TCC) visa facilitar a
 
 [FrontEnd](https://github.com/marcos-willian00/SIGO-TCC.git) do **SIGO-TCC**
 
-[Documentação]((https://github.com/marizzxxxx/SIGOTCC-DOCUMENTOS.git)) do **SIGO-TCC**
+[Documentação](https://github.com/marizzxxxx/SIGOTCC-DOCUMENTOS.git) do **SIGO-TCC**
 
 - Python 3.11+
 - FastAPI
