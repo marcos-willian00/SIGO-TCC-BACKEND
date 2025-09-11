@@ -64,7 +64,7 @@ O SIGO-TCC (Sistema Integrado de Gestão e Orientação de TCC) visa facilitar a
 - Suba os containers
 
   ```
-  docker-compose up --build
+  docker-compose up -d --build
   
   ```
 
