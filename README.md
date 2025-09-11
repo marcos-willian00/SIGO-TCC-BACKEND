@@ -14,6 +14,7 @@ O SIGO-TCC (Sistema Integrado de Gestão e Orientação de TCC) visa facilitar a
 
 ## 🛠️ Linguagem e ferramentas utilizadas:
 
+- Python 3.11+
 - FastAPI
 - Uvicorn
 - SQLAlchemy
